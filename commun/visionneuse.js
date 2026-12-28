@@ -28,5 +28,4 @@ const fin=e=>{if(!pts.delete(e.pointerId)||pts.size||e.type!=='pointerup')return
 zone.addEventListener('pointerup',fin);zone.addEventListener('pointercancel',fin);
 zone.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)),...loc(e))},{passive:false});
 const taille=new ResizeObserver(()=>{if(dlg.open)cadre?viser(cadre):pose()});taille.observe(zone);
-const enTete=new IntersectionObserver(([e])=>document.querySelector('.haut').classList.toggle('on',!e.isIntersecting));enTete.observe(document.querySelector('section>header'));
 }
