@@ -8,7 +8,7 @@ h1,h2,b{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.1;margi
 .haut{display:flex;gap:8px 20px;align-items:center;justify-content:space-between;padding-block:calc(14px + env(safe-area-inset-top)) 14px}.haut a{padding-block:10px}
 input{font:17px "Alegreya Sans",system-ui,sans-serif;color:var(--ink);background:none;border:1px solid var(--doux);border-radius:22px;height:44px;padding:0 18px;width:min(100%,280px)}
 ul{list-style:none;margin:0;padding:0}#res li{border-top:1px solid var(--fil)}#res li:last-child{border-bottom:1px solid var(--fil);margin-bottom:14px}#res a{display:inline-block;padding-block:10px}
-span,small{color:var(--doux);font-size:16px}mark{background:none;color:inherit}span{white-space:nowrap}#cote,.noms span{white-space:normal}dd small{display:block;line-height:1.3}
+span,small{color:var(--doux);font-size:16px}mark{background:none;color:inherit}span{white-space:nowrap}#cote,.noms span,.arbre span{white-space:normal}dd small{display:block;line-height:1.3}
 h1{font-size:clamp(32px,5vw,44px);margin-top:18px}.vie{color:var(--doux);margin-top:6px}
 dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:20px 0 0}dt{color:var(--doux)}dd{margin:0}
 .g{margin-top:18px}.actes{margin-top:26px}
